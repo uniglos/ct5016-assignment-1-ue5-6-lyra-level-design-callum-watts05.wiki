@@ -1,0 +1,5 @@
+![Moodboard](https://github.com/user-attachments/assets/02454d12-db42-439b-8166-0fa89afb7dc8)
+
+Shown above is the moodboard for the overall design aesthetic I intend to reference while creating the whitebox for this level. A futuristic space station theme will be conveyed through the layout, scale, and structural forms. An elimination-style map has been chosen for its symmetrical structure, supporting clear navigation and balanced gameplay.
+
+When it comes to designing the level around this theme, I will need to adapt the environment using three-dimensional forms to effectively communicate a futuristic setting through whiteboxing. To achieve this, I plan to focus on bold silhouettes and modular segments in the overall structure of the level. I also intend to divide the map into distinct sectors, such as a command room, living quarters (which will function as the spawn areas), and an observation zone, among others. These spaces, along with the connecting corridors, will be designed to support the structure of a typical elimination-style map, incorporating elements such as choke points, flanking routes, and controlled sightlines.
